@@ -1,0 +1,14 @@
+mkdir author
+cd author
+git init
+git config --global user.name "JohnDoe"
+git config --global user.email "johndoe@gmail.com"
+git config --list
+echo "Hello Git" >> file1.txt
+git add file1.txt
+git commit -m "First commit"
+git log --oneline
+git log --author="JohnDoe"
+git log --author="JohnDoe" --since="2023-01-01" --until="2023-12-31"
+git log --oneline --author="JohnDoe" --since="2023-01-01" --until="2023-12-31"
+git status
