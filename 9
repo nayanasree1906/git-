@@ -1,0 +1,16 @@
+
+mkdir history
+cd history
+git init
+git config --global user.name "Your Name"
+git config --global user.email "your_email@gmail.com"
+git config --list
+echo "hello" >> file1.txt
+git add file1.txt
+git commit -m "Added Git history information"
+echo "Welcome to Git" >> file2.txt
+git add file2.txt
+git commit -m "Second commit"
+git log --oneline
+git show <commit-id>
+git status
