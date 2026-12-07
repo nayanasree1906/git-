@@ -1,0 +1,26 @@
+
+mkdir trial
+cd trial
+git init
+git config --global user.name "Your Name"
+git config --global user.email "your_email@gmail.com"
+git config --list
+echo "hello_git" >> file1.txt
+cat file1.txt
+git add file1.txt
+git commit -m "my 1st commit"
+echo "hello_BIT" >> file2.txt
+cat file2.txt
+git add file2.txt
+git commit -m "my 2nd commit"
+git log --oneline
+git tag v1.0
+git tag
+git tag v2.0 <commit_id>
+git show v1.0
+git remote add origin https://github.com/username/trial.git
+git branch -M main
+git push -u origin main
+git push origin v1.0
+git remote -v
+git tag
