@@ -1,0 +1,28 @@
+
+mkdir cherry
+cd cherry
+git init
+git config --global user.name "Your Name"
+git config --global user.email "your_email@gmail.com"
+git config --list
+echo "hello" >> file1.txt
+git add file1.txt
+git commit -m "my initial commit"
+git checkout -b source-branch
+echo "Feature 1" >> file1.txt
+git add file1.txt
+git commit -m "Commit C1"
+echo "Feature 2" >> file2.txt
+git add file2.txt
+git commit -m "Commit C2"
+echo "Feature 3" >> file3.txt
+git add file3.txt
+git commit -m "Commit C3"
+echo "Feature 4" >> file4.txt
+git add file4.txt
+git commit -m "Commit C4"
+git log --oneline
+git checkout -b target-branch
+git cherry-pick <C2_commit_id>^..<C4_commit_id>
+git log --oneline
+git status
